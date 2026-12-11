@@ -48,3 +48,9 @@ Validation: `.github/workflows/validate-homepage.yml` builds using the GitHub
 Pages Jekyll action and checks the generated homepage, assets, redirect and JS.
 For a complete local build in a Ruby environment, use `bundle install` followed
 by `bundle exec jekyll serve`.
+
+## MiMS / AAAI 2027
+
+- 根据作者于 2026-12-11 提供的 MiMS 最终稿和明确说明，新增 AAAI 2027 已接收论文；新闻月份由作者确认为 2026.12。
+- 标题、六位作者顺序及 Xiang Ma 的通讯作者身份均核对 PDF 首页；不推断 Oral/Poster、DOI、页码或正式出版月份。
+- 全文保存于 `files/mims-aaai2027.pdf`，论文锚点为 `paper-mims`。
